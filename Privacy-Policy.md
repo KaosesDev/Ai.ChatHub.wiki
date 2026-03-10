@@ -25,7 +25,7 @@ Websites accessed through the app may have their own age requirements.
 
 Changes to This Policy
 This Privacy Policy may be updated from time to time. Updates will be posted at:
-[Your Website or GitHub Pages URL]
+https://github.com/KaosesDev/Ai.ChatHub/wiki/Privacy-Policy
 
 Contact
 For questions about this Privacy Policy, contact:
